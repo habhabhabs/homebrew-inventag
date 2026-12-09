@@ -18,23 +18,23 @@ class Inventag < Formula
     # inside on_arm or on_intel. An Intel Mac gets the same archive declared so
     # that the formula loads; install then stops with a message on its first line.
     on_arm do
-      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.0/inventag-1.5.0-darwin-arm64.tar.gz"
-      sha256 "88066e0035d8d54baea3f3eb723183ad4845e2888fbe391b4c165fe40196fbd4"
+      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.2/inventag-1.5.2-darwin-arm64.tar.gz"
+      sha256 "7bf0df641f39ef68a1befb4d0e3da545f818bed997f94b2aa78ab0ae810c4f51"
     end
     on_intel do
-      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.0/inventag-1.5.0-darwin-arm64.tar.gz"
-      sha256 "88066e0035d8d54baea3f3eb723183ad4845e2888fbe391b4c165fe40196fbd4"
+      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.2/inventag-1.5.2-darwin-arm64.tar.gz"
+      sha256 "7bf0df641f39ef68a1befb4d0e3da545f818bed997f94b2aa78ab0ae810c4f51"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.0/inventag-1.5.0-linux-x86_64.tar.gz"
-      sha256 "fc32ab4a6b99ee21bf7f1e8bc1b8e83fe3422e0aeeec5d9f1dd7588af0558b7a"
+      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.2/inventag-1.5.2-linux-x86_64.tar.gz"
+      sha256 "d957556c1db0802b405a255a701bf6e2c24664a258d3b7cf9be2cb52abd664ed"
     end
     on_arm do
-      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.0/inventag-1.5.0-linux-arm64.tar.gz"
-      sha256 "9f131c7b92d5c1d4710af272aa94021ef3692b752d1a8c2e427360f187ff9008"
+      url "https://github.com/habhabhabs/inventag-aws/releases/download/v1.5.2/inventag-1.5.2-linux-arm64.tar.gz"
+      sha256 "4007b24105f76937191b104573b536e997e5112a886e11bcb3ee2ed86399d9c6"
     end
   end
 
